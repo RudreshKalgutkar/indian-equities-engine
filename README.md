@@ -1,6 +1,6 @@
 # 📈 Indian Equities: Fundamentals, Financial Health & Valuation Engine (NSE/BSE)
 
-**Interactive Dashboard:** [Indian_Equities_Engine.pbix](Indian_Equities_Engine.pbix) (Power BI Desktop) | **ETL & Audit Pipeline:** [Data_Audit_and_ETL_Pipeline.ipynb](Data_Audit_and_ETL_Pipeline.ipynb)
+**Interactive Dashboard:** [Download Indian_Equities_Engine.pbix](https://github.com/RudreshKalgutkar/indian-equities-engine/raw/main/Indian_Equities_Engine.pbix) (Power BI Desktop) | **ETL & Audit Pipeline:** [Data_Audit_and_ETL_Pipeline.ipynb](Data_Audit_and_ETL_Pipeline.ipynb)
 
 ## 📌 Project Overview
 
