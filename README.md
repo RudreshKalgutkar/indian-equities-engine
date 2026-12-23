@@ -63,7 +63,7 @@ Designed on a standardized **1920×1080px** canvas (20px outer margins, 10px int
 
 ### Global Pop-Out Filter Panel
 
-<img src="images/06_filter_panel.png" alt="Global Pop-Out Filter Panel" width="220"/>
+<img src="images/06_filter_panel.png" alt="Global Pop-Out Filter Panel" width="150"/>
 
 ---
 
